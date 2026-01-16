@@ -1,0 +1,488 @@
+[
+  {
+    "id": 1,
+    "name": "Grand Paris Hotel",
+    "city": "Paris",
+    "stars": 5,
+    "review_count": 1850,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Indoor Heated Pool",
+      "Fitness Center",
+      "Luxury Spa",
+      "Michelin-Star Restaurant",
+      "Concierge",
+      "Valet Parking"
+    ],
+    "min_price": 480,
+    "offer_price": 390,
+    "is_favorite": false
+  },
+  {
+    "id": 2,
+    "name": "Eiffel View Inn",
+    "city": "Paris",
+    "stars": 4,
+    "review_count": 920,
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Breakfast Included",
+      "Pet Friendly",
+      "Rooftop Terrace",
+      "Air Conditioning",
+      "24-Hour Front Desk"
+    ],
+    "min_price": 220,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 3,
+    "name": "Champs Elysees Suites",
+    "city": "Paris",
+    "stars": 4,
+    "review_count": 1450,
+    "images": [
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Spa Services",
+      "Fitness Room",
+      "Concierge",
+      "Bar",
+      "Room Service"
+    ],
+    "min_price": 350,
+    "offer_price": 295,
+    "is_favorite": false
+  },
+  {
+    "id": 4,
+    "name": "Montmartre Boutique Hotel",
+    "city": "Paris",
+    "stars": 4,
+    "review_count": 780,
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Bar Lounge",
+      "Pet Friendly",
+      "Terrace",
+      "Daily Housekeeping",
+      "Non-Smoking"
+    ],
+    "min_price": 195,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 5,
+    "name": "The Savoy",
+    "city": "London",
+    "stars": 5,
+    "review_count": 2200,
+    "images": [
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Indoor Pool",
+      "Spa & Sauna",
+      "Afternoon Tea",
+      "Theater District",
+      "Concierge",
+      "Butler Service"
+    ],
+    "min_price": 650,
+    "offer_price": 550,
+    "is_favorite": false
+  },
+  {
+    "id": 6,
+    "name": "Claridge's",
+    "city": "London",
+    "stars": 5,
+    "review_count": 1900,
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1584132917147-6d0a7c8e7c6c?w=800",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Luxury Spa",
+      "Fitness Center",
+      "Fine Dining",
+      "Mayfair Location",
+      "Valet"
+    ],
+    "min_price": 800,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 7,
+    "name": "The Dorchester",
+    "city": "London",
+    "stars": 5,
+    "review_count": 1700,
+    "images": [
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Spa",
+      "Indoor Pool",
+      "Michelin Restaurants",
+      "Concierge",
+      "Park Views"
+    ],
+    "min_price": 720,
+    "offer_price": 620,
+    "is_favorite": false
+  },
+  {
+    "id": 8,
+    "name": "Shoreditch House",
+    "city": "London",
+    "stars": 4,
+    "review_count": 1050,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Rooftop Pool",
+      "Gym",
+      "Bar & Lounge",
+      "Creative Vibes",
+      "Event Spaces"
+    ],
+    "min_price": 280,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 9,
+    "name": "The Plaza",
+    "city": "New York",
+    "stars": 5,
+    "review_count": 2500,
+    "images": [
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1584132917147-6d0a7c8e7c6c?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Spa",
+      "Fitness Center",
+      "Afternoon Tea",
+      "Central Park Views",
+      "Concierge"
+    ],
+    "min_price": 550,
+    "offer_price": 450,
+    "is_favorite": false
+  },
+  {
+    "id": 10,
+    "name": "The Standard, High Line",
+    "city": "New York",
+    "stars": 4,
+    "review_count": 1300,
+    "images": [
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Rooftop Bar",
+      "Gym",
+      "Biergarten",
+      "Hudson Views",
+      "Pet Friendly"
+    ],
+    "min_price": 300,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 11,
+    "name": "The Mandarin Oriental",
+    "city": "New York",
+    "stars": 5,
+    "review_count": 1800,
+    "images": [
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Luxury Spa",
+      "Indoor Pool",
+      "Fine Dining",
+      "City Skyline Views",
+      "Concierge"
+    ],
+    "min_price": 850,
+    "offer_price": 720,
+    "is_favorite": false
+  },
+  {
+    "id": 12,
+    "name": "Ace Hotel Brooklyn",
+    "city": "New York",
+    "stars": 4,
+    "review_count": 950,
+    "images": [
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1584132917147-6d0a7c8e7c6c?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Bar & Restaurant",
+      "Gym",
+      "Rooftop",
+      "Art Installations",
+      "Bike Rental"
+    ],
+    "min_price": 250,
+    "offer_price": 210,
+    "is_favorite": false
+  },
+  {
+    "id": 13,
+    "name": "Park Hyatt Tokyo",
+    "city": "Tokyo",
+    "stars": 5,
+    "review_count": 1600,
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Spa & Sauna",
+      "Indoor Pool",
+      "Fine Dining",
+      "City Views",
+      "Concierge"
+    ],
+    "min_price": 600,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 14,
+    "name": "Aman Tokyo",
+    "city": "Tokyo",
+    "stars": 5,
+    "review_count": 1400,
+    "images": [
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Luxury Spa",
+      "Infinity Pool",
+      "Japanese Cuisine",
+      "Zen Gardens",
+      "Butler Service"
+    ],
+    "min_price": 900,
+    "offer_price": 780,
+    "is_favorite": false
+  },
+  {
+    "id": 15,
+    "name": "Hoshinoya Tokyo",
+    "city": "Tokyo",
+    "stars": 5,
+    "review_count": 1100,
+    "images": [
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1584132917147-6d0a7c8e7c6c?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Onsen Baths",
+      "Ryokan Style",
+      "Kaiseki Dining",
+      "Tea Ceremony",
+      "Concierge"
+    ],
+    "min_price": 750,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 16,
+    "name": "Capsule Hotel Shinjuku",
+    "city": "Tokyo",
+    "stars": 3,
+    "review_count": 800,
+    "images": [
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Shared Lounge",
+      "24-Hour Desk",
+      "Laundry",
+      "Vending Machines"
+    ],
+    "min_price": 50,
+    "offer_price": 40,
+    "is_favorite": false
+  },
+  {
+    "id": 17,
+    "name": "Le Marais Charm Hotel",
+    "city": "Paris",
+    "stars": 4,
+    "review_count": 680,
+    "images": [
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Breakfast Included",
+      "Courtyard",
+      "Bike Rental",
+      "Air Conditioning",
+      "Pet Friendly"
+    ],
+    "min_price": 210,
+    "offer_price": 175,
+    "is_favorite": false
+  },
+  {
+    "id": 18,
+    "name": "The Hoxton, Shoreditch",
+    "city": "London",
+    "stars": 4,
+    "review_count": 1200,
+    "images": [
+      "https://images.unsplash.com/photo-1561501878-aabd62634533?w=800",
+      "https://images.unsplash.com/photo-1576354302919-96748cb8299e?w=800",
+      "https://images.unsplash.com/photo-1584132917147-6d0a7c8e7c6c?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Rooftop Pool",
+      "Bar & Restaurant",
+      "Co-Working Space",
+      "Bike Hire"
+    ],
+    "min_price": 220,
+    "offer_price": 190,
+    "is_favorite": false
+  },
+  {
+    "id": 19,
+    "name": "Wythe Hotel",
+    "city": "New York",
+    "stars": 4,
+    "review_count": 1100,
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800",
+      "https://images.unsplash.com/photo-1611892440504-42a792a0327d?w=800",
+      "https://images.unsplash.com/photo-1578683015146-bda8d9168a7e?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Rooftop Bar",
+      "Restaurant",
+      "Brooklyn Views",
+      "Event Spaces"
+    ],
+    "min_price": 280,
+    "offer_price": null,
+    "is_favorite": false
+  },
+  {
+    "id": 20,
+    "name": "Andaz Tokyo",
+    "city": "Tokyo",
+    "stars": 5,
+    "review_count": 1300,
+    "images": [
+      "https://images.unsplash.com/photo-1562790351-d273a961e0e9?w=800",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800",
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
+    ],
+    "amenities": [
+      "Free WiFi",
+      "Infinity Pool",
+      "Spa",
+      "Rooftop Bar",
+      "Panoramic Views",
+      "Concierge"
+    ],
+    "min_price": 550,
+    "offer_price": 480,
+    "is_favorite": false
+  }
+]
